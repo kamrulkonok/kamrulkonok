@@ -1,8 +1,10 @@
 <h1 align="center">Md Kamrul Islam</h1>
 
+<!--
 <p align="center">
   <strong>Lecturer in Computer Science</strong>
 </p>
+-->
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=BRSs1h4AAAAJ">
@@ -21,6 +23,7 @@
 
 ---
 
+<!--
 ## About
 
 I am a **Lecturer in the Department of Computer Science at American International University-Bangladesh (AIUB)** and an AI researcher with a background in **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Process Models, Deep Learning, and Medical Imaging**.
@@ -35,6 +38,7 @@ My research interests include:
 Feel free to reach out to advance science and explore potential collaboration.
 
 ---
+-->
 
 ## Selected Publications
 
